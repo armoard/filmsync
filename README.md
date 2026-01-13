@@ -1,7 +1,7 @@
 # FilmSync
 FilmSync is a social application that lets you interact with friends, review movies, and customize your profile. The platform provides robust backend features like authentication, file storage, and API management.
 
-The project is currently being hosted at: **[myfilmsync.com](https://myfilmsync.com)**.
+This project is not currently hosted.
 
 # Technologies 
 ## Backend
