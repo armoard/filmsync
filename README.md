@@ -2,7 +2,8 @@
 
 Find a movie, write a review and see what your friends thought. Follow other movie fans, discuss their reviews and pin your favorite films to your profile.
 
-[Watch the FilmSync demo](docs/filmsync-demo.webm)
+[FilmSync-Luna-v3.webm](https://github.com/user-attachments/assets/7010affb-8e3a-434c-a579-6d7485464fa1)
+
 
 ## Stack
 
