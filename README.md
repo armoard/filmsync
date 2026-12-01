@@ -4,7 +4,8 @@
 I built FilmSync to answer a question I often have when choosing a movie: *what did my friends think of it?* Search for a film, open its page and see how people you follow rated it. You can write your own review, discuss it in the comments and pin your favorite films to your profile.
 
 
-[FilmSync.webm](https://github.com/user-attachments/assets/7010affb-8e3a-434c-a579-6d7485464fa1)
+[FilmSync.webm](https://github.com/user-attachments/assets/41c80f7b-4d59-4b49-ba81-1b7a94cdfa69)
+
 
 ## How I built it
 
