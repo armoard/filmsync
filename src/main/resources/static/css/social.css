@@ -77,6 +77,11 @@ body {
     background-color: #1b1f23;
 }
 
+.profiles-grid li:only-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+}
+
 
 .profile-container {
     display: flex;

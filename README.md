@@ -1,3 +1,19 @@
 # FilmSync
 
-FilmSync is a social app for interacting with friends, reviewing movies, and customizing profiles, built primarily to showcase backend capabilities. The backend uses Java 17 with Spring Boot, Spring Security for authentication, AWS S3 for file storage, MySQL with Hibernate as the ORM, and the frontend is HTML/CSS/JavaScript; deployment was prepared for Railway. The project is functional but not currently hosted.
+Find a movie, write a review and see what your friends thought. Follow other movie fans, discuss their reviews and pin your favorite films to your profile.
+
+[Watch the FilmSync demo](docs/filmsync-demo.webm)
+
+## Stack
+
+React renders the interface. Spring Boot and Spring Security handle requests and authentication, MySQL stores profiles and reviews, and TMDB supplies the movie catalog. Profile uploads use Amazon S3.
+
+## Run locally
+
+1. Install Java 17 and Maven. Create a MySQL database named `filmsync`.
+2. Copy `.env.example` to `.env` and fill in your MySQL credentials and TMDB API key. Configure Gmail for email delivery and the S3 bucket and credentials for profile uploads in `src/main/resources/application.yml` and `.env`.
+3. Run `mvn spring-boot:run` from the project root and open [localhost:8080](http://localhost:8080).
+
+## Development
+
+React pages and shared components live in `frontend/src/`. After editing them, run `npm ci` and `npm run build` from `frontend/`. Commit the rebuilt bundle in `src/main/resources/static/js/` so Spring can serve it directly. Run `mvn verify` from the root to build and test the backend.

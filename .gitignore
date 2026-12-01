@@ -37,4 +37,7 @@ build/
 
 ### ENV ###
 .env
-.gitattributes
+.env.*
+!.env.example
+frontend/node_modules/
+*.log

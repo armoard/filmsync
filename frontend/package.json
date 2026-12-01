@@ -1,0 +1,17 @@
+{
+  "name": "filmsync-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.tsx --bundle --minify --format=iife --outfile=../src/main/resources/static/js/filmsync.js",
+    "watch": "npm run build -- --watch"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.21.5"
+  }
+}

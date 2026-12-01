@@ -77,10 +77,9 @@ body {
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   text-align: center;
   width: 250px;
-  height: 200px;
+  min-height: 200px;
   margin: 0 auto;
   box-sizing: border-box;
-  overflow: hidden;
 }
 
 .profile-pic {
@@ -100,11 +99,13 @@ body {
   justify-content: center;
   text-align: center;
   flex-grow: 1;
-  overflow: hidden;
+  width: 100%;
 }
 
 .username {
   font-size: 16px;
+  flex: none;
+  line-height: 1.45;
   font-weight: bold;
   color: #EAE4E4;
   margin-bottom: 5px;
@@ -120,6 +121,7 @@ body {
 }
 
 .description {
+  margin: 4px 0 0;
   font-size: 14px;
   color: #ccc;
   white-space: normal;
