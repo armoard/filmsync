@@ -603,3 +603,5 @@ body {
 .stat a:hover {
     color: #a97fca;
 }
+.react-edit { background: transparent; border: 0; padding: .25em; min-width: 1.5em; min-height: 1.5em; cursor: pointer; }
+
