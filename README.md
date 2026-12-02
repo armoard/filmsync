@@ -22,7 +22,7 @@ I built the backend in **Java 17 with Spring Boot** and later migrated the front
 ## Run locally
 
 1. Install Java 17 and Maven, then create a MySQL database named `filmsync`.
-2. Copy `.env.example` to `.env` and fill in your database and service credentials. For profile uploads, configure your S3 bucket and region in `src/main/resources/application.yml`.
-3. From the project root, run `mvn spring-boot:run` and open [localhost:8080](http://localhost:8080).
+2. Copy `.env.example` to `.env` and fill in your database and service credentials. For profile uploads, configure your S3 bucket and region in `backend/src/main/resources/application.yml`.
+3. From `backend/`, run `mvn spring-boot:run` and open [localhost:8080](http://localhost:8080).
 
-The compiled React bundle is included. After editing the frontend, run `npm ci` and `npm run build` from `frontend/`. To build and test the project, run `mvn verify` from the repository root.
+The compiled React bundle is included. After editing the frontend, run `npm ci` and `npm run build` from `frontend/`. To build and test the project, run `mvn verify` from `backend/`.

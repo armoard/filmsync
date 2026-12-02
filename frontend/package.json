@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "esbuild src/main.tsx --bundle --minify --format=iife --outfile=../src/main/resources/static/js/filmsync.js",
+    "build": "esbuild src/main.tsx --bundle --minify --format=iife --outfile=../backend/src/main/resources/static/js/filmsync.js",
     "watch": "npm run build -- --watch"
   },
   "dependencies": {
