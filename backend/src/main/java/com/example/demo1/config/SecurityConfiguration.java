@@ -21,7 +21,6 @@ public class SecurityConfiguration {
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http
-                /*.addFilterBefore(new DebugFilter(), SecurityContextPersistenceFilter.class)*/
                 .csrf(csrf -> csrf.disable())
                 .authorizeHttpRequests(authorize -> authorize
                         .requestMatchers("/", "/auth/**", "/css/**", "/js/**", "/images/**").permitAll()

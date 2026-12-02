@@ -1,11 +1,14 @@
 import React, { useEffect, useState } from 'react';
 
-
 type Movie = { id: number; title: string };
 
 export default function MovieSearch() {
   const [input, setInput] = useState('');
-  const [response, setResponse] = useState<{ query: string; movies: Movie[]; failed?: boolean } | null>(null);
+  const [response, setResponse] = useState<{
+    query: string;
+    movies: Movie[];
+    failed?: boolean;
+  } | null>(null);
   const query = input.trim();
 
   useEffect(() => {
@@ -39,20 +42,26 @@ export default function MovieSearch() {
   return (
     <>
       <div className="input-wrapper">
-        <input type="text" id="searchInput" aria-label="Search for a movie" placeholder="Search for a movie..."
-          value={input} onChange={event => setInput(event.target.value)} />
+        <input
+          type="text"
+          id="searchInput"
+          aria-label="Search for a movie"
+          placeholder="Search for a movie..."
+          value={input}
+          onChange={(event) => setInput(event.target.value)}
+        />
         <i className="fas fa-search search-icon" aria-hidden="true"></i>
       </div>
       <div id="searchResults" className={movies.length ? 'results show' : 'results'}>
-        {movies.map(movie => (
+        {movies.map((movie) => (
           <div className="movie-item" key={movie.id}>
             <a href={'/movie/' + movie.id}>{movie.title}</a>
           </div>
         ))}
       </div>
-      {current?.failed && <p role="alert">An error occurred while fetching search results.</p>}
+      {current?.failed && (
+        <p role="alert">An error occurred while fetching search results.</p>
+      )}
     </>
   );
 }
-
-
